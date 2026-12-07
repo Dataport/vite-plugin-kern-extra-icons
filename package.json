@@ -42,7 +42,7 @@
 	"devDependencies": {
 		"@commitlint/cli": "^21.2.4",
 		"@commitlint/config-conventional": "^21.0.2",
-		"@dataport/eslint-config-geodev": "^1.0.0-alpha.3",
+		"@dataport/eslint-config-geodev": "^2.0.0",
 		"@kern-ux/native": "^2.9.0",
 		"@types/node": "^26.6.11",
 		"conventional-changelog": "^8.1.3",
