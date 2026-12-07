@@ -40,7 +40,7 @@
 		"README.md"
 	],
 	"devDependencies": {
-		"@commitlint/cli": "^21.2.4",
+		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^21.0.2",
 		"@dataport/eslint-config-geodev": "^2.0.0",
 		"@kern-ux/native": "^2.9.0",
